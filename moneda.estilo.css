@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    /* Fondo degradado más elegante (combinación lineal + radial para profundidad) */
+    background: radial-gradient(circle at 10% 10%, rgba(255,255,255,0.35), transparent 80%),
+                            linear-gradient(138deg, #004fe2 0%, #002851 35%, #4e4c4c 70%, #000000 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #22313f;
+}
+
+/* Caja central con aspecto ligero y elegante */
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.82);
+    padding: 48px;
+    border-radius: 26px;
+    box-shadow: 0 10px 30px rgba(34, 49, 63, 0.12);
+    max-width: 520px;
+    width: 100%;
+    border: 1px solid rgba(34, 49, 63, 0.04);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    /* Fallback for browsers without backdrop-filter */
+    background-color: rgba(255,255,255,0.90);
+    position: relative;
+}
+
+/* Icono */
+.icon {
+    color: #f39c12;
+    margin-bottom: 18px;
+    font-size: 2.2rem;
+}
+
+/* Título elegante (serif para contraste) */
+.title {
+    font-family: 'Playfair Display', serif;
+    color: #162029;
+    font-size: 2.6rem;
+    margin-bottom: 18px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    line-height: 1.05;
+}
+
+/* Conversor */
+.converter {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.input-amount {
+    padding: 14px;
+    font-size: 1.1rem;
+    border: 2px solid #e6eef8;
+    border-radius: 14px;
+    width: 100%;
+    outline: none;
+    background-color: #fbfdff;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.input-amount:focus {
+    border-color: #66a6ff;
+    box-shadow: 0 6px 20px rgba(102,166,255,0.12);
+    background-color: #f3f9ff;
+}
+
+/* Selectores */
+.currency-selectors {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.currency-selector {
+    width: 48%;
+}
+
+label {
+    font-size: 1rem;
+    color: #556b73;
+    margin-bottom: 8px;
+    display: inline-block;
+    font-weight: 600;
+}
+
+.select {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 12px;
+    border: 2px solid #e6eef8;
+    background-color: #fbfdff;
+    outline: none;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.select:focus {
+    border-color: #6be0a6;
+    box-shadow: 0 6px 18px rgba(107,224,166,0.10);
+    background-color: #f7fffb;
+}
+
+/* Botón elegante */
+.convert-btn {
+    background-color: #1f3b57;
+    color: #fff;
+    font-size: 1.14rem;
+    padding: 14px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: background-color 0.22s ease, transform 0.14s ease, box-shadow 0.22s ease;
+    font-weight: 600;
+    box-shadow: 0 6px 18px rgba(31,59,87,0.12);
+    font-family: 'Inter', sans-serif;
+}
+
+.convert-btn:hover {
+    background-color: #233f57;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(35,63,87,0.12);
+}
+
+/* Resultado */
+.result {
+    margin-top: 22px;
+    font-size: 1.45rem;
+    color: #243746;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    .currency-selectors {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .currency-selector {
+        width: 100%;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+
+    .container {
+        padding: 30px;
+        border-radius: 18px;
+    }
+}

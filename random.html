@@ -23,7 +23,15 @@
             padding: 40px;
             border-radius: 15px;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            /* Soporte Safari + navegadores modernos */
+            -webkit-backdrop-filter: blur(10px);
             backdrop-filter: blur(10px);
+
+            /* Fallback visual para navegadores sin backdrop-filter */
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            position: relative;
+            overflow: hidden;
             max-width: 800px;
             width: 100%;
         }
